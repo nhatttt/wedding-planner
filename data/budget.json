@@ -41,14 +41,72 @@
       "name": "Attire & Beauty",
       "allocated": 4000,
       "spent": 0,
-      "payments": []
+      "payments": [],
+      "sourcing": {
+        "vietnam": {
+          "items": [
+            { "item": "Wedding dress (custom)", "estimatedCostVN": 500, "estimatedCostUS": 2500 },
+            { "item": "Bridesmaid dresses x6", "estimatedCostVN": 600, "estimatedCostUS": 1800 },
+            { "item": "Groom suit (custom)", "estimatedCostVN": 250, "estimatedCostUS": 1000 },
+            { "item": "Groomsmen suits x6", "estimatedCostVN": 900, "estimatedCostUS": 3600 },
+            { "item": "Ao dai - couple", "estimatedCostVN": 200, "estimatedCostUS": 600 },
+            { "item": "Ao dai - family (4)", "estimatedCostVN": 300, "estimatedCostUS": 900 }
+          ],
+          "notes": "Hoi An tailors. Allow 2-3 fittings over 5-7 days. Bring reference photos and fabric swatches."
+        }
+      }
     },
     {
       "id": "stationery",
       "name": "Stationery & Invitations",
       "allocated": 1500,
       "spent": 0,
-      "payments": []
+      "payments": [],
+      "sourcing": {
+        "vietnam": {
+          "items": [
+            { "item": "Invitation suite (200 sets)", "estimatedCostVN": 300, "estimatedCostUS": 1200 },
+            { "item": "Programs & menus", "estimatedCostVN": 100, "estimatedCostUS": 400 },
+            { "item": "Thank you cards (200)", "estimatedCostVN": 80, "estimatedCostUS": 300 }
+          ],
+          "notes": "Print shops in Saigon District 1/3. Bring finalized designs on USB. Letterpress and foil available."
+        }
+      }
+    },
+    {
+      "id": "jewelry",
+      "name": "Jewelry & Accessories",
+      "allocated": 2000,
+      "spent": 0,
+      "payments": [],
+      "sourcing": {
+        "vietnam": {
+          "items": [
+            { "item": "Wedding bands (18k gold pair)", "estimatedCostVN": 600, "estimatedCostUS": 2000 },
+            { "item": "Bridal jewelry set", "estimatedCostVN": 200, "estimatedCostUS": 800 },
+            { "item": "Bridesmaid gifts/jewelry", "estimatedCostVN": 150, "estimatedCostUS": 500 }
+          ],
+          "notes": "Saigon gold district (Phu Nhuan) or Ben Thanh area. Verify karat purity, get certificates."
+        }
+      }
+    },
+    {
+      "id": "decor-extras",
+      "name": "Decor & Favors",
+      "allocated": 1500,
+      "spent": 0,
+      "payments": [],
+      "sourcing": {
+        "vietnam": {
+          "items": [
+            { "item": "Wedding favors (200)", "estimatedCostVN": 200, "estimatedCostUS": 800 },
+            { "item": "Silk table runners/napkins", "estimatedCostVN": 150, "estimatedCostUS": 600 },
+            { "item": "Lanterns & fabric decor", "estimatedCostVN": 100, "estimatedCostUS": 400 },
+            { "item": "Embroidered handkerchiefs", "estimatedCostVN": 50, "estimatedCostUS": 200 }
+          ],
+          "notes": "Saigon fabric markets (Soai Kinh Lam) for bulk. Custom embroidery in Hoi An."
+        }
+      }
     },
     {
       "id": "transportation",
@@ -60,9 +118,16 @@
     {
       "id": "misc",
       "name": "Miscellaneous & Buffer",
-      "allocated": 3500,
+      "allocated": 2000,
       "spent": 0,
       "payments": []
     }
-  ]
+  ],
+  "vietnamTrip": {
+    "timing": "Spring 2027 (March-April)",
+    "duration": "2-3 weeks recommended",
+    "locations": ["Hoi An (tailoring)", "Ho Chi Minh City (printing, jewelry, fabric)", "Hanoi (silk, embroidery)"],
+    "totalEstimatedSavings": 9650,
+    "notes": "Plan Hoi An first (tailoring needs multiple fittings over days), then HCMC for everything else. Ship bulky items home via Vietnam Post or DHL."
+  }
 }
