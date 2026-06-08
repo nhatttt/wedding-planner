@@ -1,0 +1,23 @@
+{
+  "wedding": {
+    "dateRange": {
+      "earliest": "2027-09-25",
+      "latest": "2027-11-07",
+      "preferredMonth": "October"
+    },
+    "location": {
+      "region": "Western Massachusetts / Connecticut",
+      "areas": ["Berkshires", "Pioneer Valley", "Litchfield County", "Hartford County"]
+    },
+    "guestCount": {
+      "min": 150,
+      "max": 200,
+      "estimated": 175
+    },
+    "budget": {
+      "min": 40000,
+      "max": 60000,
+      "target": 50000
+    }
+  }
+}

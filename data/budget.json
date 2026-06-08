@@ -1,0 +1,68 @@
+{
+  "totalBudget": 50000,
+  "categories": [
+    {
+      "id": "venue",
+      "name": "Venue",
+      "allocated": 12500,
+      "spent": 0,
+      "payments": []
+    },
+    {
+      "id": "catering",
+      "name": "Catering & Bar",
+      "allocated": 15000,
+      "spent": 0,
+      "payments": []
+    },
+    {
+      "id": "photography",
+      "name": "Photography & Video",
+      "allocated": 5000,
+      "spent": 0,
+      "payments": []
+    },
+    {
+      "id": "flowers",
+      "name": "Flowers & Decor",
+      "allocated": 4000,
+      "spent": 0,
+      "payments": []
+    },
+    {
+      "id": "music",
+      "name": "Music & Entertainment",
+      "allocated": 3000,
+      "spent": 0,
+      "payments": []
+    },
+    {
+      "id": "attire",
+      "name": "Attire & Beauty",
+      "allocated": 4000,
+      "spent": 0,
+      "payments": []
+    },
+    {
+      "id": "stationery",
+      "name": "Stationery & Invitations",
+      "allocated": 1500,
+      "spent": 0,
+      "payments": []
+    },
+    {
+      "id": "transportation",
+      "name": "Transportation",
+      "allocated": 1500,
+      "spent": 0,
+      "payments": []
+    },
+    {
+      "id": "misc",
+      "name": "Miscellaneous & Buffer",
+      "allocated": 3500,
+      "spent": 0,
+      "payments": []
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "milestones": [
+    {
+      "id": "1",
+      "month": "2026-06",
+      "title": "Set Budget & Guest List",
+      "tasks": [
+        { "id": "t1", "text": "Finalize total budget", "status": "in-progress" },
+        { "id": "t2", "text": "Draft initial guest list", "status": "not-started" },
+        { "id": "t3", "text": "Research venue options", "status": "not-started" }
+      ]
+    },
+    {
+      "id": "2",
+      "month": "2026-07",
+      "title": "Venue Search",
+      "tasks": [
+        { "id": "t4", "text": "Visit top venue choices", "status": "not-started" },
+        { "id": "t5", "text": "Compare venue pricing and availability", "status": "not-started" },
+        { "id": "t6", "text": "Book venue and sign contract", "status": "not-started" }
+      ]
+    },
+    {
+      "id": "3",
+      "month": "2026-08",
+      "title": "Book Key Vendors",
+      "tasks": [
+        { "id": "t7", "text": "Research and book photographer", "status": "not-started" },
+        { "id": "t8", "text": "Research and book caterer", "status": "not-started" },
+        { "id": "t9", "text": "Research DJ or band options", "status": "not-started" }
+      ]
+    },
+    {
+      "id": "4",
+      "month": "2026-10",
+      "title": "Attire & Stationery",
+      "tasks": [
+        { "id": "t10", "text": "Start dress/suit shopping", "status": "not-started" },
+        { "id": "t11", "text": "Design save-the-dates", "status": "not-started" }
+      ]
+    },
+    {
+      "id": "5",
+      "month": "2027-01",
+      "title": "Detail Planning",
+      "tasks": [
+        { "id": "t12", "text": "Book florist", "status": "not-started" },
+        { "id": "t13", "text": "Plan ceremony details", "status": "not-started" },
+        { "id": "t14", "text": "Send save-the-dates", "status": "not-started" }
+      ]
+    },
+    {
+      "id": "6",
+      "month": "2027-04",
+      "title": "Invitations & Logistics",
+      "tasks": [
+        { "id": "t15", "text": "Send formal invitations", "status": "not-started" },
+        { "id": "t16", "text": "Arrange transportation", "status": "not-started" },
+        { "id": "t17", "text": "Book hotel room blocks", "status": "not-started" }
+      ]
+    },
+    {
+      "id": "7",
+      "month": "2027-07",
+      "title": "Final Preparations",
+      "tasks": [
+        { "id": "t18", "text": "Final dress/suit fittings", "status": "not-started" },
+        { "id": "t19", "text": "Confirm all vendor details", "status": "not-started" },
+        { "id": "t20", "text": "Finalize seating chart", "status": "not-started" },
+        { "id": "t21", "text": "Create day-of timeline", "status": "not-started" }
+      ]
+    }
+  ]
+}
