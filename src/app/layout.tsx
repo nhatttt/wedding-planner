@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Wedding Planner",
-  description: "Fall 2027 wedding planning - Western MA/CT",
+  description: "Late Summer 2028 wedding planning - Western MA/CT",
 };
 
 export default function RootLayout({
@@ -30,7 +30,7 @@ export default function RootLayout({
     >
       <body className="min-h-screen flex bg-slate-50 font-[family-name:var(--font-geist-sans)]">
         <Sidebar />
-        <main className="flex-1 p-8 overflow-y-auto">{children}</main>
+        <main className="flex-1 p-4 pt-16 md:p-8 md:pt-8 overflow-y-auto">{children}</main>
       </body>
     </html>
   );
