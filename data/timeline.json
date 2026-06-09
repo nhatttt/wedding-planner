@@ -12,7 +12,7 @@
     },
     {
       "id": "2",
-      "month": "2026-07",
+      "month": "2026-09",
       "title": "Venue Search",
       "tasks": [
         { "id": "t4", "text": "Visit top venue choices", "status": "not-started" },
@@ -22,7 +22,7 @@
     },
     {
       "id": "3",
-      "month": "2026-08",
+      "month": "2026-12",
       "title": "Book Key Vendors",
       "tasks": [
         { "id": "t7", "text": "Research and book photographer", "status": "not-started" },
@@ -32,42 +32,46 @@
     },
     {
       "id": "4",
-      "month": "2026-10",
-      "title": "Attire & Stationery",
+      "month": "2027-03",
+      "title": "Vietnam Trip — Sourcing",
       "tasks": [
-        { "id": "t10", "text": "Start dress/suit shopping", "status": "not-started" },
-        { "id": "t11", "text": "Design save-the-dates", "status": "not-started" }
+        { "id": "t10", "text": "Wedding dress custom tailoring (Hoi An)", "status": "not-started" },
+        { "id": "t11", "text": "Suits and bridesmaid dresses (Hoi An)", "status": "not-started" },
+        { "id": "t12", "text": "Stationery and invitations printing (HCMC)", "status": "not-started" },
+        { "id": "t13", "text": "Jewelry — wedding bands and accessories (HCMC)", "status": "not-started" },
+        { "id": "t14", "text": "Favors, decor, and fabric (HCMC/Hoi An)", "status": "not-started" }
       ]
     },
     {
       "id": "5",
-      "month": "2027-01",
-      "title": "Detail Planning",
+      "month": "2027-06",
+      "title": "Wedding Party & Stationery",
       "tasks": [
-        { "id": "t12", "text": "Book florist", "status": "not-started" },
-        { "id": "t13", "text": "Plan ceremony details", "status": "not-started" },
-        { "id": "t14", "text": "Send save-the-dates", "status": "not-started" }
+        { "id": "t15", "text": "Finalize wedding party", "status": "not-started" },
+        { "id": "t16", "text": "Send save-the-dates", "status": "not-started" },
+        { "id": "t17", "text": "Book florist", "status": "not-started" }
       ]
     },
     {
       "id": "6",
-      "month": "2027-04",
+      "month": "2028-02",
       "title": "Invitations & Logistics",
       "tasks": [
-        { "id": "t15", "text": "Send formal invitations", "status": "not-started" },
-        { "id": "t16", "text": "Arrange transportation", "status": "not-started" },
-        { "id": "t17", "text": "Book hotel room blocks", "status": "not-started" }
+        { "id": "t18", "text": "Send formal invitations", "status": "not-started" },
+        { "id": "t19", "text": "Arrange transportation", "status": "not-started" },
+        { "id": "t20", "text": "Book hotel room blocks", "status": "not-started" }
       ]
     },
     {
       "id": "7",
-      "month": "2027-07",
+      "month": "2028-05",
       "title": "Final Preparations",
       "tasks": [
-        { "id": "t18", "text": "Final dress/suit fittings", "status": "not-started" },
-        { "id": "t19", "text": "Confirm all vendor details", "status": "not-started" },
-        { "id": "t20", "text": "Finalize seating chart", "status": "not-started" },
-        { "id": "t21", "text": "Create day-of timeline", "status": "not-started" }
+        { "id": "t21", "text": "Final dress/suit fittings", "status": "not-started" },
+        { "id": "t22", "text": "Confirm all vendor details", "status": "not-started" },
+        { "id": "t23", "text": "Finalize seating chart", "status": "not-started" },
+        { "id": "t24", "text": "Create day-of timeline", "status": "not-started" },
+        { "id": "t25", "text": "Rehearsal dinner planning", "status": "not-started" }
       ]
     }
   ]

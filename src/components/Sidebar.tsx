@@ -7,6 +7,7 @@ const navItems = [
   { href: "/", label: "Dashboard", icon: "◉" },
   { href: "/budget", label: "Budget", icon: "$" },
   { href: "/vendors", label: "Vendors", icon: "◈" },
+  { href: "/party", label: "Wedding Party", icon: "♦" },
   { href: "/timeline", label: "Timeline", icon: "▸" },
   { href: "/venues", label: "Venues", icon: "⌂" },
 ];
@@ -18,7 +19,7 @@ export default function Sidebar() {
     <aside className="w-64 bg-slate-900 text-white flex flex-col min-h-screen">
       <div className="p-6 border-b border-slate-700">
         <h1 className="text-lg font-semibold tracking-tight">Wedding Planner</h1>
-        <p className="text-xs text-slate-400 mt-1">Fall 2027 • Western MA/CT</p>
+        <p className="text-xs text-slate-400 mt-1">Late Summer 2028 • Western MA/CT</p>
       </div>
       <nav className="flex-1 p-4 space-y-1">
         {navItems.map((item) => {
@@ -41,7 +42,7 @@ export default function Sidebar() {
       </nav>
       <div className="p-4 border-t border-slate-700">
         <div className="text-xs text-slate-500">
-          ~15 months to go
+          ~26 months to go
         </div>
       </div>
     </aside>

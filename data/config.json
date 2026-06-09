@@ -1,9 +1,9 @@
 {
   "wedding": {
     "dateRange": {
-      "earliest": "2027-09-25",
-      "latest": "2027-11-07",
-      "preferredMonth": "October"
+      "earliest": "2028-08-15",
+      "latest": "2028-10-15",
+      "preferredSeason": "Late Summer / Early Fall"
     },
     "location": {
       "region": "Western Massachusetts / Connecticut",
@@ -18,6 +18,7 @@
       "min": 40000,
       "max": 60000,
       "target": 50000
-    }
+    },
+    "notes": "Off-peak season — better venue availability and pricing"
   }
 }

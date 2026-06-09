@@ -22,7 +22,7 @@ export default function Dashboard() {
       <header className="mb-8">
         <h1 className="text-2xl font-bold text-slate-900">Dashboard</h1>
         <p className="text-slate-500 mt-1">
-          Wedding: {configData.wedding.dateRange.preferredMonth} 2027 •{" "}
+          Wedding: {configData.wedding.dateRange.preferredSeason} 2028 •{" "}
           {configData.wedding.guestCount.estimated} guests •{" "}
           {configData.wedding.location.region}
         </p>
